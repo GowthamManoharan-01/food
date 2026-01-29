@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+
+    <!-- Bootstrap CSS -->
+<link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  rel="stylesheet"
+/>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    
+
+    <!-- ====== NAVBAR ====== -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <img src="https://i.imgur.com/2x0sQwY.png" alt="Masala Logo" class="logo" />
+      <span>SpiceBlend</span>
+    </a>
+
+    <!-- Hamburger -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <h1>Bringing Authentic Flavors to Every Kitchen</h1>
+      <p>Experience the purest blend of tradition and taste with our premium spices.</p>
+      <button class="explore-btn">Explore Products</button>
+    </div>
+    <div class="hero-image">
+      <img src="https://i.pinimg.com/736x/d3/ed/87/d3ed874b511b7887a112fc39f63d068e.jpg" alt="Masala Product" />
+    </div>
+  </div>
+</section>
+
+<!-- ====== SECOND HERO SECTION ====== -->
+<section class="second-hero-section" id="home">
+  <div class="container text-center">
+    <h1 class="second-hero-title">
+      Taste the Tradition of <span>SpiceBlend Masala</span>
+    </h1>
+    <p class="second-hero-subtitle">
+      Pure. Aromatic. Authentic Flavors from Our Kitchen to Yours.
+    </p>
+
+    <div class="row justify-content-center mt-5">
+      <!-- Product 1 -->
+      <div class="col-md-3 col-6 mb-4">
+        <div class="second-masala-card" data-aos="zoom-in">
+          <img src="https://i.imgur.com/IclYcC5.png" alt="Chilli Powder" />
+          <h3>Chilli Powder</h3>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-3 col-6 mb-4">
+        <div class="second-masala-card" data-aos="zoom-in" data-aos-delay="100">
+          <img src="https://i.imgur.com/LCeOqZq.png" alt="Turmeric Powder" />
+          <h3>Turmeric Powder</h3>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-3 col-6 mb-4">
+        <div class="second-masala-card" data-aos="zoom-in" data-aos-delay="200">
+          <img src="https://i.imgur.com/2QknGoK.png" alt="Coriander Powder" />
+          <h3>Coriander Powder</h3>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-md-3 col-6 mb-4">
+        <div class="second-masala-card" data-aos="zoom-in" data-aos-delay="300">
+          <img src="https://i.imgur.com/6xShWbK.png" alt="Garam Masala" />
+          <h3>Garam Masala</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  document.addEventListener("scroll", () => {
+    const hero = document.querySelector(".hero-text");
+    const pos = hero.getBoundingClientRect().top;
+    if (pos < window.innerHeight - 100) {
+      hero.classList.add("visible");
+    }
+  });
+</script>
+
+</body>
+</html>
